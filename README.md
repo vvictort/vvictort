@@ -32,7 +32,7 @@
 
 - 🎓 Computer Science student at **UBC**
 - 💼 Currently an **Automation Analyst Co-op @ RBC Global Security**
-- 👨‍🏫 Teaching Assistant for **CPSC 310 — Software Engineering**
+- 👨‍🏫 Teaching Assistant for **CPSC 310 — Software Engineering (2026W1, 2026W2)**
 - 🚀 Interested in **software engineering, cloud infrastructure, AI/ML, and developer tools**
 
 ---
