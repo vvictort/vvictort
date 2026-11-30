@@ -23,7 +23,7 @@
 <h1 align="center">hey, I'm Victor 👋</h1>
 
 <p align="center">
-  Computer Science @ UBC · Software Developer · Builder
+  Computer Science + TA @ UBC · Software Developer
 </p>
 
 ---
